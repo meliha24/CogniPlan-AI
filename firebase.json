@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "cogniplan-639d7",
+          "appId": "1:940039209844:android:c2c6fdef535ec23b106221",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "cogniplan-639d7",
+          "configurations": {
+            "android": "1:940039209844:android:c2c6fdef535ec23b106221",
+            "ios": "1:940039209844:ios:5b660f2943371380106221",
+            "macos": "1:940039209844:ios:5b660f2943371380106221",
+            "web": "1:940039209844:web:72393fe4abf620e8106221",
+            "windows": "1:940039209844:web:fd1d25527754f7a8106221"
+          }
+        }
+      }
+    }
+  }
+}

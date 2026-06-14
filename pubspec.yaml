@@ -1,0 +1,39 @@
+name: cogni_plan
+description: "Интелигентен систем за управување со когнитивен товар - ФИНКИ Дипломска"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  firebase_core: ^3.10.0
+  firebase_auth: ^5.4.1     # Ова е линијата што ти недостига
+  cloud_firestore: ^5.6.0   # Ова ќе ни треба за задачите во облак
+  dart_openai: ^6.1.1
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+  # Менаџирање на состојба
+  provider: ^6.1.1
+  # Графикони за аналитика
+  fl_chart: ^0.66.0
+  # Локална меморија
+  shared_preferences: ^2.2.2
+  # Работа со датуми
+  intl: ^0.19.0
+  # Уникатни ID
+  uuid: ^4.3.3
+  # Икони
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
